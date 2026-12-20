@@ -539,7 +539,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   changeSceneButton: {fileID: 1995754436}
-  panel: {fileID: 0}
+  panel: {fileID: 1800202194}
   sceneId: 1
 --- !u!1 &1524764248
 GameObject:
